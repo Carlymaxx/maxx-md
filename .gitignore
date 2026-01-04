@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+.vscode/
+dist/
+build/
+.cache/
+coverage/
+logs/
+*.log
+config.env
+Maxx/creds.json

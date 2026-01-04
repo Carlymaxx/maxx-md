@@ -1,3 +1,28 @@
+# maxx-md
+
+This repository contains a WhatsApp bot project and related scripts.
+
+Quick start
+
+Prerequisites:
+- Node.js installed
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run (if the project defines a start script):
+
+```bash
+npm start
+```
+
+Notes:
+- Sensitive files such as `config.env` and `Maxx/creds.json` are excluded from the repository via `.gitignore`.
+
+License: MIT
 # Maxx-tech
 A WhatsApp bot with rich and multiple features created by carlymaxx.
 <a href="https://cooltext.com"><img src="https://images.cooltext.com/5741905.gif" width="415" height="94" alt="MAXX~XMD" /></a>
